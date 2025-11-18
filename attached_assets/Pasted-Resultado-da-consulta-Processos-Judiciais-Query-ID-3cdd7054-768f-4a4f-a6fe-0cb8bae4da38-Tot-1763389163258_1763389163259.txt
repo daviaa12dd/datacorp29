@@ -1,0 +1,609 @@
+Resultado da consulta
+Processos Judiciais
+Query ID:
+
+3cdd7054-768f-4a4f-a6fe-0cb8bae4da38
+
+Total de Processos:
+
+4
+
+Total de Processos como Autor:
+
+2
+
+Total de Processos como Réu:
+
+1
+
+Número:
+
+50019534220198130346
+
+Nome da Corte:
+
+TJMG
+
+Nível da Corte:
+
+1
+
+Tipo da Corte:
+
+CIVEL
+
+Distrito da Corte:
+
+JABOTICATUBAS
+
+Estado:
+
+MG
+
+Assunto Principal:
+
+DIREITO TRIBUTARIO (14) - IMPOSTOS (5916) - IPTU/ IMPOSTO PREDIAL E TERRITORIAL URBANO (5952
+
+Data de Notificação:
+
+20/12/2019
+
+Data de Publicação:
+
+12/07/2022
+
+Data de Captura:
+
+20/03/2025
+
+Data da Última Movimentação:
+
+25/08/2022
+
+Nome do Tipo do Processo no CNJ (Inferido):
+
+EXECUÇÃO FISCAL
+
+Partes:
+
+MUNICIPIO DE JABOTICATUBAS
+
+Documento:
+
+18.715.417/0001-04
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Ativo
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+EXEQUENTE
+
+Data de Ultima Captura da Parte:
+
+20/03/2025
+
+WALANE APARECIDA DOS SANTOS
+
+Documento:
+
+061.091.706-40
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Passivo
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+EXECUTADO(A)
+
+Data de Ultima Captura da Parte:
+
+20/03/2025
+
+Número:
+
+50093397520208130480
+
+Nome da Corte:
+
+TJMG
+
+Nível da Corte:
+
+1
+
+Tipo da Corte:
+
+CIVEL
+
+Distrito da Corte:
+
+PATOS DE MINAS
+
+Estado:
+
+MG
+
+Assunto Principal:
+
+DIREITO PROCESSUAL CIVIL E DO TRABALHO (8826) - OBJETOS DE CARTAS PRECATORIAS CIVEIS/DE ORDEM (11781) - CITACAO (11783
+
+Data de Notificação:
+
+14/12/2020
+
+Data de Publicação:
+
+27/07/2021
+
+Data de Captura:
+
+30/04/2025
+
+Data da Última Movimentação:
+
+04/01/2022
+
+Nome do Tipo do Processo no CNJ (Inferido):
+
+CARTA PRECATÓRIA CÍVEL
+
+Partes:
+
+WALANE APARECIDA DOS SANTOS
+
+Documento:
+
+061.091.706-40
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+DEPRECANTE
+
+Data de Ultima Captura da Parte:
+
+30/04/2025
+
+TIAGO SOSTENES DOS SANTOS
+
+Documento:
+
+055.696.786-03
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+ADVOGADO (DEPRECANTE)
+
+Data de Ultima Captura da Parte:
+
+30/04/2025
+
+POLLYANA NUNES VIANA FERNANDES
+
+Documento:
+
+075.989.796-42
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Passivo
+
+É Inferência:
+
+SIM
+
+Detalhes:
+
+SpecificType:
+
+REU/RE
+
+Data de Ultima Captura da Parte:
+
+30/04/2025
+
+MAYKOOL NUNES VIANA
+
+Documento:
+
+077.988.046-33
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Passivo
+
+É Inferência:
+
+SIM
+
+Detalhes:
+
+SpecificType:
+
+REU/RE
+
+Data de Ultima Captura da Parte:
+
+30/04/2025
+
+Número:
+
+50001387320208130346
+
+Nome da Corte:
+
+TJMG
+
+Nível da Corte:
+
+1
+
+Tipo da Corte:
+
+CIVEL
+
+Distrito da Corte:
+
+JABOTICATUBAS
+
+Estado:
+
+MG
+
+Assunto Principal:
+
+DIREITO CIVIL (899) - FAMILIA (5626) - UNIAO ESTAVEL OU CONCUBINATO (7656) - RECONHECIMENTO / DISSOLUCAO (7677
+
+Data de Notificação:
+
+13/02/2020
+
+Data de Publicação:
+
+16/08/2022
+
+Data de Captura:
+
+28/04/2025
+
+Data da Última Movimentação:
+
+12/07/2024
+
+Nome do Tipo do Processo no CNJ (Inferido):
+
+PROCEDIMENTO COMUM CÍVEL
+
+Partes:
+
+V G D S V
+
+Documento:
+
+152.867.686-60
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Passivo
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+REU/RE
+
+Data de Ultima Captura da Parte:
+
+28/04/2025
+
+MINISTERIO PUBLICO DO ESTADO DE MINAS GERAIS
+
+Documento:
+
+20.971.057/0001-45
+
+Parte está Ativa:
+
+NÃO
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+FISCAL DA LEI
+
+Data de Ultima Captura da Parte:
+
+08/01/2023
+
+Número:
+
+50022090920248130346
+
+Nome da Corte:
+
+TJMG
+
+Nível da Corte:
+
+1
+
+Tipo da Corte:
+
+CIVEL
+
+Distrito da Corte:
+
+JABOTICATUBAS
+
+Estado:
+
+MG
+
+Assunto Principal:
+
+DIREITO DO CONSUMIDOR (1156) - CONTRATOS DE CONSUMO (7771) - SEGURO (7621
+
+Data de Notificação:
+
+09/04/2024
+
+Data de Publicação:
+
+10/04/2024
+
+Data de Captura:
+
+11/03/2025
+
+Data da Última Movimentação:
+
+15/01/2025
+
+Nome do Tipo do Processo no CNJ (Inferido):
+
+PROCEDIMENTO COMUM CÍVEL
+
+Partes:
+
+WALANE APARECIDA DOS SANTOS
+
+Documento:
+
+061.091.706-40
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Ativo
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+AUTOR
+
+Data de Ultima Captura da Parte:
+
+11/03/2025
+
+LUCAS JOSE PEDROSA SOUZA
+
+Documento:
+
+065.025.826-64
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+ADVOGADO (AUTOR)
+
+Data de Ultima Captura da Parte:
+
+11/03/2025
+
+TIAGO SOSTENES DOS SANTOS
+
+Documento:
+
+055.696.786-03
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+ADVOGADO (AUTOR)
+
+Data de Ultima Captura da Parte:
+
+11/03/2025
+
+METROPOLITAN LIFE SEGUROS E PREVIDENCIA PRIVADA SA
+
+Documento:
+
+02.102.498/0001-29
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Passivo
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+REU/RE
+
+Data de Ultima Captura da Parte:
+
+11/03/2025
+
+EDUARDO CHALFIN
+
+Documento:
+
+689.268.477-72
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+ADVOGADO (REU/RE)
+
+Data de Ultima Captura da Parte:
+
+11/03/2025
+
+VANESSA DRUMMOND BARRETO
+
+Documento:
+
+247.598.958-09
+
+Parte está Ativa:
+
+SIM
+
+Polaridade:
+
+Neutro
+
+É Inferência:
+
+NÃO
+
+Detalhes:
+
+SpecificType:
+
+ADVOGADO (REU/RE)
+
+Data de Ultima Captura da Parte:
+
+11/03/2025
